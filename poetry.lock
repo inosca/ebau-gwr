@@ -704,14 +704,14 @@ drf = ["djangorestframework"]
 
 [[package]]
 name = "django-generic-api-permissions"
-version = "3.0.1"
+version = "3.0.2"
 description = "Generic API permissions and visibilities for Django"
 optional = false
 python-versions = "<4,>=3.12"
 groups = ["main"]
 files = [
-    {file = "django_generic_api_permissions-3.0.1-py3-none-any.whl", hash = "sha256:f27382daaa7489cf5c6b140cd465bf5baa67f00b21e61f7af372956b2d5eaf73"},
-    {file = "django_generic_api_permissions-3.0.1.tar.gz", hash = "sha256:9cfea423f023343b086e9f60750baf6a116d09e5ff5c6c7d8974f78368590240"},
+    {file = "django_generic_api_permissions-3.0.2-py3-none-any.whl", hash = "sha256:fb792f56d55678dbf5be101301f5e30c1ac6a42eccc242a7ed1525150f99f6d6"},
+    {file = "django_generic_api_permissions-3.0.2.tar.gz", hash = "sha256:2d8eac016809acf3b29c4faafb693d2d8f6035acd49ce8dfdd837e53ad6c38fb"},
 ]
 
 [package.dependencies]
